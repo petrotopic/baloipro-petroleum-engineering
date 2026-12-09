@@ -4,7 +4,7 @@
 
 🚀 Baloipro – Petroleum Engineering Automation
 
-Baloipro is a free petroleum engineering application designed to help petroleum engineers perform well performance analysis, validate well test data, and improve production modelling workflows.
+Baloipro – Free Petroleum Engineering Software for Well Performance Analysis, Well Model Automation, IPR/VLP Modelling, Well Test Validation and Production Optimization.
 
 The application brings together practical engineering tools in one place, helping engineers perform calculations, analyze production data, compare well performance, and support technical decision-making.
 
