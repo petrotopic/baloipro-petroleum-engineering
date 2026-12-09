@@ -1,4 +1,4 @@
-# baloipro-petroleum-engineering
+# Baloipro – Free Petroleum Engineering Software
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=petrotopic.baloipro-petroleum-engineering-main&left_text=Visitors&left_color=%231d5101&right_color=%231ab517)
 
