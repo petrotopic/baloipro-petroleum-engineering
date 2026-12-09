@@ -1,5 +1,5 @@
 # Baloipro Petroleum – Free Petroleum Engineering Software
-
+![visitors](https://visitor-badge.laobi.icu/badge?page_id=petrotopic.baloipro-petroleum-engineering-release&left_text=Visitors&left_color=%231d5101&right_color=%231ab517)
 **Practical Engineering. Smart Automation. Better Production Workflows.**
 
 Baloipro is a free petroleum engineering application developed to support production technology, well performance analysis, engineering automation and production optimization.
