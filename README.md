@@ -1,12 +1,12 @@
-# Baloipro Petroleum – Petroleum Engineering Software & Automation
+# Baloipro Petroleum – Free Petroleum Engineering Software
 
 **Practical Engineering. Smart Automation. Better Production Workflows.**
 
 Baloipro is a free petroleum engineering application developed to support production technology, well performance analysis, engineering automation and production optimization.
 
-Built from practical petroleum engineering knowledge and engineering workflow experience, Baloipro brings selected engineering tools and automation capabilities into a single Windows application.
+Built from practical petroleum engineering knowledge and real-world engineering workflow experience, Baloipro brings selected engineering tools and automation capabilities together in a single Windows application.
 
-The objective is to simplify repetitive engineering tasks, improve workflow efficiency and make practical petroleum engineering utilities more accessible to engineers.
+The objective is to simplify repetitive engineering tasks, improve workflow efficiency and make practical petroleum engineering utilities more accessible to the oil and gas community.
 
 **Baloipro – Engineering Knowledge Translated into Practical Automation.**
 
@@ -14,19 +14,21 @@ The objective is to simplify repetitive engineering tasks, improve workflow effi
 
 ## 🚀 About Baloipro
 
-Baloipro is an independent petroleum engineering software project focused on practical applications in production technology and well performance engineering.
+Baloipro is an independent petroleum engineering software initiative developed with a focus on practical production technology and well performance engineering applications.
 
-The application is designed around real-world engineering workflows, with an emphasis on:
+The project combines petroleum engineering knowledge, engineering problem-solving and software automation to support selected technical workflows.
 
-- Well performance evaluation.
-- Production technology workflows.
+Its development focuses on:
+
+- Well performance analysis.
+- Production technology applications.
 - Well model matching and validation.
 - IPR/VLP modelling and analysis.
-- Engineering calculations.
 - Production data evaluation.
+- Engineering calculations.
 - Automation of repetitive engineering activities.
 
-Rather than introducing another complicated engineering platform, Baloipro aims to provide practical utilities that complement existing engineering tools and workflows.
+Baloipro is intended to complement existing engineering workflows, providing practical utilities without replacing established engineering software or professional engineering judgment.
 
 ---
 
@@ -54,11 +56,11 @@ Provide practical calculation utilities for selected petroleum engineering appli
 Automate selected engineering workflows and reduce repetitive manual activities involving supported applications.
 
 ### 8. Continuous Development
-Additional engineering tools, automation features and practical utilities may be introduced in future releases.
+Additional engineering utilities, analysis capabilities and automation features may be introduced in future releases.
 
 ---
 
-## 👨‍💻 Engineering Background & Development Philosophy
+## 👨‍💻 Engineering Background & Philosophy
 
 Baloipro is developed from a practical petroleum engineering and production technology perspective.
 
@@ -70,11 +72,11 @@ The development philosophy focuses on combining:
 - Engineering workflow automation.
 - Software development and digital solutions.
 
-The intention is to bridge the gap between engineering knowledge and practical software applications.
+The aim is to bridge the gap between engineering knowledge and practical software applications.
 
 **Engineering should not only be about understanding problems. It should also be about developing smarter ways to solve them.**
 
-Baloipro is an independent engineering initiative and does not represent or imply endorsement by any employer, operator, software vendor or third-party organization.
+Baloipro is an independent community-oriented project and does not represent or imply endorsement by any employer, operator, software vendor or third-party organization.
 
 ---
 
@@ -103,11 +105,11 @@ Baloipro acts as an independent engineering automation layer to support selected
 
 ---
 
-## 💻 Download Baloipro – FREE TO USE
+## 📥 Download Baloipro – FREE TO USE
 
 Baloipro is distributed as a standalone Windows executable.
 
-You do not need to manually run C++ scripts or configure a development environment to get started.
+No need to manually run C++ scripts or configure a development environment to get started.
 
 ### Available Packages
 
@@ -120,47 +122,47 @@ You do not need to manually run C++ scripts or configure a development environme
 
 **[DOWNLOAD BALOIPRO – GITHUB RELEASES](https://github.com/petrotopic/baloipro-petroleum-engineering/releases)**
 
-Always obtain the application from the official release page of this repository.
+Always obtain Baloipro from the official GitHub Releases page.
 
-### Installation
+---
+
+## 🛠️ Installation & Getting Started
 
 1. Visit the official GitHub Releases page.
 2. Download `baloipro.exe` or `baloipro.zip`.
 3. If downloading the ZIP package, extract its contents to your preferred folder.
 4. Launch `baloipro.exe`.
 5. Explore the available engineering tools and analysis features.
-6. For IPM automation, ensure the relevant IPM applications are installed and properly licensed.
+6. For IPM automation, ensure that the relevant IPM applications are installed and properly licensed.
 
 ---
 
-## 🔐 Software Security & Trust
+## 🔐 Software Security & Distribution Transparency
 
-Software security and user confidence are important considerations when distributing standalone Windows applications.
+Baloipro is distributed free of charge as a community-oriented engineering application.
 
-To help users evaluate Baloipro before installation:
+To keep distribution accessible and minimize development costs, the current Windows executable is distributed **without a commercial code-signing certificate**.
 
-- Download releases only from this official repository.
-- Review the release notes and version information.
-- Check published SHA-256 checksums when provided.
-- Review available antivirus scan results when published.
-- Follow your organization's IT and software installation policies.
+Please note:
 
-### Windows Defender & Antivirus Notice
+- Windows SmartScreen or antivirus software may display warnings for unsigned or less widely distributed applications.
+- The current executable does not carry a verified publisher identity through a code-signing certificate.
+- SHA-256 checksums are not currently published.
+- An antivirus warning should neither automatically be interpreted as proof of malware nor dismissed as a false positive.
 
-As a newly distributed executable, Baloipro may initially receive Windows SmartScreen or antivirus warnings due to limited application reputation or other security assessment factors.
+### Recommended Precautions
 
-Such warnings should not automatically be interpreted as proof that an application is safe or unsafe.
+- Download the application only from the official GitHub Releases page.
+- Review Windows and antivirus security warnings.
+- Independently assess the application before use.
+- Consult your organization's IT/security team when necessary.
+- Do not disable antivirus protection or bypass organizational security controls to install the application.
 
-Users should:
+Users should make their own informed decisions before running downloaded executable files.
 
-- Verify the download source.
-- Review security warnings carefully.
-- Consult their IT/security team when necessary.
-- Avoid disabling antivirus protection or bypassing security controls to install the application.
+Future distribution improvements may be introduced as the project develops.
 
-Future releases may include additional software distribution and verification measures, such as executable code signing and published release checksums.
-
-**User security and transparent software distribution remain important development priorities.**
+**Transparency, accessibility and responsible software distribution are important principles of Baloipro.**
 
 ---
 
@@ -190,13 +192,13 @@ PROSPER, GAP and MBAL are third-party commercial applications. Their respective 
 
 Baloipro does not claim ownership of these products and does not include, redistribute or replace their software or licensing.
 
-Users are responsible for complying with all applicable third-party software licensing agreements and organizational IT policies.
+Users are responsible for complying with applicable third-party software licensing agreements and organizational IT policies.
 
 ---
 
-## 🌍 Knowledge Sharing & Engineering Community
+## 🌍 Community & Knowledge Sharing
 
-Petroleum engineering continues to evolve through technology, automation, digitalization and practical knowledge sharing.
+Petroleum engineering continues to evolve through digitalization, automation, technological innovation and practical knowledge sharing.
 
 Baloipro is developed with the objective of making selected engineering utilities and automation capabilities more accessible to the petroleum engineering community.
 
@@ -216,12 +218,14 @@ The long-term vision is to develop useful engineering utilities that help profes
 
 Whether you are a petroleum engineer, production engineer, reservoir engineer, well performance specialist or engineering student, you are welcome to explore Baloipro.
 
+The project is shared freely with the engineering community to encourage learning, practical application and continuous improvement.
+
 **Let's make petroleum engineering workflows smarter through practical engineering and automation.**
 
 ### BALOIPRO PETROLEUM
 
 **Practical Engineering. Smart Automation. Better Production Workflows.**
 
-[Download Baloipro](https://github.com/petrotopic/baloipro-petroleum-engineering/releases) | [Explore Source Repository](https://github.com/petrotopic/baloipro-petroleum-engineering)
+[Download Baloipro](https://github.com/petrotopic/baloipro-petroleum-engineering/releases) | [Explore Repository](https://github.com/petrotopic/baloipro-petroleum-engineering)
 
-*An independent petroleum engineering software initiative.*
+*An independent, free-to-use petroleum engineering community project.*
